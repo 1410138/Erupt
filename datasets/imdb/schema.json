@@ -1,0 +1,154 @@
+{
+    "tables": {
+        "aka_name": [
+            "an_id",
+            "an_person_id",
+            "an_name",
+            "an_imdb_index",
+            "an_name_pcode_cf",
+            "an_name_pcode_nf",
+            "an_surname_pcode",
+            "an_md5sum"
+        ],
+        "aka_title": [
+            "at_id",
+            "at_movie_id",
+            "at_title",
+            "at_imdb_index",
+            "at_kind_id",
+            "at_production_year",
+            "at_phonetic_code",
+            "at_episode_of_id",
+            "at_season_nr",
+            "at_episode_nr",
+            "at_note",
+            "at_md5sum"
+        ],
+        "cast_info": [
+            "ci_id",
+            "ci_person_id",
+            "ci_movie_id",
+            "ci_person_role_id",
+            "ci_note",
+            "ci_nr_order",
+            "ci_role_id"
+        ],
+        "char_name": [
+            "chn_id",
+            "chn_name",
+            "chn_imdb_index",
+            "chn_imdb_id",
+            "chn_name_pcode_nf",
+            "chn_surname_pcode",
+            "chn_md5sum"
+        ],
+        "comp_cast_type": [
+            "cct_id",
+            "cct_kind"
+        ],
+        "company_name": [
+            "cn_id",
+            "cn_name",
+            "cn_country_code",
+            "cn_imdb_id",
+            "cn_name_pcode_nf",
+            "cn_name_pcode_sf",
+            "cn_md5sum"
+        ],
+        "company_type": [
+            "ct_id",
+            "ct_kind"
+        ],
+        "complete_cast": [
+            "cc_id",
+            "cc_movie_id",
+            "cc_subject_id",
+            "cc_status_id"
+        ],
+        "info_type": [
+            "it_id",
+            "it_info"
+        ],
+        "keyword": [
+            "k_id",
+            "k_keyword",
+            "k_phonetic_code"
+        ],
+        "kind_type": [
+            "kt_id",
+            "kt_kind"
+        ],
+        "link_type": [
+            "lt_id",
+            "lt_link"
+        ],
+        "movie_companies": [
+            "mc_id",
+            "mc_movie_id",
+            "mc_company_id",
+            "mc_company_type_id",
+            "mc_note"
+        ],
+        "movie_info": [
+            "mi_id",
+            "mi_movie_id",
+            "mi_info_type_id",
+            "mi_info",
+            "mi_note"
+        ],
+        "movie_info_idx": [
+            "mi_idx_id",
+            "mi_idx_movie_id",
+            "mi_idx_info_type_id",
+            "mi_idx_info",
+            "mi_idx_note"
+        ],
+        "movie_keyword": [
+            "mk_id",
+            "mk_movie_id",
+            "mk_keyword_id"
+        ],
+        "movie_link": [
+            "ml_id",
+            "ml_movie_id",
+            "ml_linked_movie_id",
+            "ml_link_type_id"
+        ],
+        "name": [
+            "n_id",
+            "n_name",
+            "n_imdb_index",
+            "n_imdb_id",
+            "n_gender",
+            "n_name_pcode_cf",
+            "n_name_pcode_nf",
+            "n_surname_pcode",
+            "n_md5sum"
+        ],
+        "person_info": [
+            "pi_id",
+            "pi_person_id",
+            "pi_info_type_id",
+            "pi_info",
+            "pi_note"
+        ],
+        "role_type": [
+            "rt_id",
+            "rt_role"
+        ],
+        "title": [
+            "t_id",
+            "t_title",
+            "t_imdb_index",
+            "t_kind_id",
+            "t_production_year",
+            "t_imdb_id",
+            "t_phonetic_code",
+            "t_episode_of_id",
+            "t_season_nr",
+            "t_episode_nr",
+            "t_series_years",
+            "t_md5sum"
+        ]
+    }
+}

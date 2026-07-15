@@ -1,0 +1,217 @@
+{
+  "tables": {
+    "aka_name": {
+      "row_count": 792075,
+      "ndv": {
+        "an_id": 792075,
+        "an_person_id": 545677,
+        "an_name": 750151,
+        "an_imdb_index": 4,
+        "an_name_pcode_cf": 21856,
+        "an_name_pcode_nf": 21138,
+        "an_surname_pcode": 4311,
+        "an_md5sum": 750154
+      }
+    },
+    "aka_title": {
+      "row_count": 326019,
+      "ndv": {
+        "at_id": 326019,
+        "at_movie_id": 189397,
+        "at_title": 283660,
+        "at_imdb_index": 12,
+        "at_kind_id": 6,
+        "at_production_year": 128,
+        "at_phonetic_code": 19761,
+        "at_episode_of_id": 3,
+        "at_season_nr": 4,
+        "at_episode_nr": 5,
+        "at_note": 3340,
+        "at_md5sum": 310956
+      }
+    },
+    "cast_info": {
+      "row_count": 36244344,
+      "ndv": {
+        "ci_id": 36244344,
+        "ci_person_id": 4051810,
+        "ci_movie_id": 2331601,
+        "ci_person_role_id": 3140339,
+        "ci_note": 715571,
+        "ci_nr_order": 1094,
+        "ci_role_id": 11
+      }
+    },
+    "char_name": {
+      "row_count": 2669659,
+      "ndv": {
+        "chn_id": 2669659,
+        "chn_name": 2669425,
+        "chn_imdb_index": 6,
+        "chn_imdb_id": 0,
+        "chn_name_pcode_nf": 22904,
+        "chn_surname_pcode": 17198,
+        "chn_md5sum": 2669659
+      }
+    },
+    "comp_cast_type": {
+      "row_count": 4,
+      "ndv": {
+        "cct_id": 4,
+        "cct_kind": 4
+      }
+    },
+    "company_name": {
+      "row_count": 211037,
+      "ndv": {
+        "cn_id": 211037,
+        "cn_name": 202273,
+        "cn_country_code": 215,
+        "cn_imdb_id": 0,
+        "cn_name_pcode_nf": 18134,
+        "cn_name_pcode_sf": 17440,
+        "cn_md5sum": 211037
+      }
+    },
+    "company_type": {
+      "row_count": 4,
+      "ndv": {
+        "ct_id": 4,
+        "ct_kind": 4
+      }
+    },
+    "complete_cast": {
+      "row_count": 135086,
+      "ndv": {
+        "cc_id": 135086,
+        "cc_movie_id": 93514,
+        "cc_subject_id": 2,
+        "cc_status_id": 2
+      }
+    },
+    "info_type": {
+      "row_count": 113,
+      "ndv": {
+        "it_id": 113,
+        "it_info": 113
+      }
+    },
+    "keyword": {
+      "row_count": 134132,
+      "ndv": {
+        "k_id": 134132,
+        "k_keyword": 134132,
+        "k_phonetic_code": 15481
+      }
+    },
+    "kind_type": {
+      "row_count": 7,
+      "ndv": {
+        "kt_id": 7,
+        "kt_kind": 7
+      }
+    },
+    "link_type": {
+      "row_count": 18,
+      "ndv": {
+        "lt_id": 18,
+        "lt_link": 18
+      }
+    },
+    "movie_companies": {
+      "row_count": 2609129,
+      "ndv": {
+        "mc_id": 2609129,
+        "mc_movie_id": 1087236,
+        "mc_company_id": 234997,
+        "mc_company_type_id": 2,
+        "mc_note": 66450
+      }
+    },
+    "movie_info": {
+      "row_count": 14835720,
+      "ndv": {
+        "mi_id": 14835720,
+        "mi_movie_id": 2468825,
+        "mi_info_type_id": 71,
+        "mi_info": 2720930,
+        "mi_note": 133610
+      }
+    },
+    "movie_info_idx": {
+      "row_count": 1380035,
+      "ndv": {
+        "mi_idx_id": 1380035,
+        "mi_idx_movie_id": 459925,
+        "mi_idx_info_type_id": 5,
+        "mi_idx_info": 146245,
+        "mi_idx_note": 0
+      }
+    },
+    "movie_keyword": {
+      "row_count": 4523930,
+      "ndv": {
+        "mk_id": 4523930,
+        "mk_movie_id": 476794,
+        "mk_keyword_id": 134170
+      }
+    },
+    "movie_link": {
+      "row_count": 29997,
+      "ndv": {
+        "ml_id": 29997,
+        "ml_movie_id": 6411,
+        "ml_linked_movie_id": 16169,
+        "ml_link_type_id": 16
+      }
+    },
+    "name": {
+      "row_count": 4067688,
+      "ndv": {
+        "n_id": 4067688,
+        "n_name": 3522767,
+        "n_imdb_index": 179,
+        "n_imdb_id": 0,
+        "n_gender": 2,
+        "n_name_pcode_cf": 23583,
+        "n_name_pcode_nf": 23261,
+        "n_surname_pcode": 4671,
+        "n_md5sum": 4067688
+      }
+    },
+    "person_info": {
+      "row_count": 2963664,
+      "ndv": {
+        "pi_id": 2963664,
+        "pi_person_id": 550721,
+        "pi_info_type_id": 22,
+        "pi_info": 1925067,
+        "pi_note": 49991
+      }
+    },
+    "role_type": {
+      "row_count": 12,
+      "ndv": {
+        "rt_id": 12,
+        "rt_role": 12
+      }
+    },
+    "title": {
+      "row_count": 2456218,
+      "ndv": {
+        "t_id": 2456218,
+        "t_title": 1454222,
+        "t_imdb_index": 24,
+        "t_kind_id": 6,
+        "t_production_year": 132,
+        "t_imdb_id": 0,
+        "t_phonetic_code": 23243,
+        "t_episode_of_id": 50187,
+        "t_season_nr": 96,
+        "t_episode_nr": 14787,
+        "t_series_years": 1406,
+        "t_md5sum": 2456218
+      }
+    }
+  }
+}
